@@ -11,6 +11,12 @@ Portfolio:
 https://nogor-design.github.io/portfolio-showcase/
 ```
 
+Quant / trading systems portfolio:
+
+```text
+https://fintech-portfolio-seven.vercel.app/
+```
+
 Resume:
 
 ```text
@@ -49,11 +55,15 @@ Hi Laura,
 
 I made another round of updates to the portfolio since the first version you saw. I tried to make it easier to review quickly and easier for you to forward to recruiters or clients who need practical AI/software work.
 
-Portfolio: https://nogor-design.github.io/portfolio-showcase/
+AI/Internal Tools portfolio: https://nogor-design.github.io/portfolio-showcase/
+
+Quant/Trading Systems portfolio: https://fintech-portfolio-seven.vercel.app/
 
 Resume: https://nogor-design.github.io/portfolio-showcase/Eric_Irwin_AI_Software_Engineer_Lead_Resume.pdf
 
-The three best links to open first are Workflow MRI, the live Trades Resource Command Center demo, and the Recipe Optimizer clickable mockup. Workflow MRI is the new flagship: it shows how I turn messy files and handoffs into a governed operating system with a generated process graph, risks, review queue, automation candidates, audit trail, eval report, and handoff package. The Trades demo shows a staffing operations dashboard built around daily workflow, customer review, open orders, assignment endings, and recruiter follow-up. The Recipe Optimizer mockup shows the design process side: how I think through a complex operator workflow before turning it into production software.
+If the role is AI platforms, internal tools, or workflow automation, the three best links to open first are Workflow MRI, the live Trades Resource Command Center demo, and the Recipe Optimizer clickable mockup. Workflow MRI is the new flagship: it shows how I turn messy files and handoffs into a governed operating system with a generated process graph, risks, review queue, automation candidates, audit trail, eval report, and handoff package. The Trades demo shows a staffing operations dashboard built around daily workflow, customer review, open orders, assignment endings, and recruiter follow-up. The Recipe Optimizer mockup shows the design process side: how I think through a complex operator workflow before turning it into production software.
+
+If the role is more quant / fintech / trading-systems focused, the best starting point is the companion quant portfolio. That version leads with TA Foundation, capability workbenches, market-data infrastructure, research rigor, and execution-adjacent systems instead of the broader AI/internal-tools story.
 
 The portfolio is strongest for work around internal tools, AI workflow systems, spreadsheet-to-product builds, analytics/reporting systems, and local-first platforms where private data, review loops, and proof matter.
 
@@ -72,7 +82,14 @@ Eric is strongest when the work is messy, operational, and hard to explain befor
 - Analytics/reporting systems for complex decisions
 - Local-first or private-data-aware software
 
+Audience routes:
+
+- Use the AI/Internal Tools portfolio first for workflow automation, governed AI systems, operations dashboards, and spreadsheet-to-product work.
+- Use the Quant/Trading Systems portfolio first for market-data pipelines, backtest analytics, strategy validation, risk modeling, and execution-adjacent tooling.
+
 ## Best Links To Open First
+
+### AI / Internal Tools Path
 
 1. Workflow MRI
    - Use for: AI workflow systems, internal-tool discovery, process mapping, governance, evals, and messy operations automation.
@@ -97,6 +114,20 @@ Eric is strongest when the work is messy, operational, and hard to explain befor
 6. TraderDan Client Site
    - Use for: client-facing launch surfaces, product sites, conversion paths, domain-sensitive copy.
    - Why it matters: it shows a polished public site that can launch before every future integration is complete.
+
+### Quant / Trading Systems Path
+
+1. Quant & Trading Systems portfolio
+   - Use for: fintech, quant engineering, market-data infrastructure, research rigor, and execution-adjacent systems.
+   - Why it matters: it reframes the same body of work around the end-to-end trading stack instead of the broader AI/internal-tools story.
+
+2. TA Foundation
+   - Use for: analytics, report generation, strategy discovery, optimizer workflows, and public-safe research packaging.
+   - Why it matters: it is the deepest system asset in the trading stack and the clearest proof of research-platform breadth.
+
+3. Capability Workbenches and MA-Anchor demo
+   - Use for: strategy validation, anti-overfit controls, and cross-instrument proof.
+   - Why it matters: it demonstrates that the research story includes honest gates, not just attractive backtests.
 
 ## 60-Second Talk Track
 

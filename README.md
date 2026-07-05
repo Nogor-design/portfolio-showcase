@@ -27,6 +27,7 @@ Do not invent portfolio projects until existing projects have been inspected, re
 | `WEEK_TWO_RUNBOOK.md` | Public deployment, sharing, polish, and outreach plan |
 | `WEEK_THREE_RUNBOOK.md` | Recruiter-facing polish, worker coordination, and sixth-case gate |
 | `WEEK_FOUR_RUNBOOK.md` | Sixth-case public-safe demo package and verification |
+| `PORTFOLIO_30_DAY_EXECUTION_CHECKLIST.md` | 30-day gap-closing execution plan from 2026-07-05 through 2026-08-03 |
 
 Current expansion work also includes a Week 5 candidate pass adding the TraderDan
 client site, MA-Cross and Large Candle strategy-analysis workbenches, and the
